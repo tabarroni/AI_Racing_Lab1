@@ -148,7 +148,7 @@ TextureImporter:
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
-  spriteMode: 2
+  spriteMode: 1
   spriteExtrude: 1
   spriteMeshType: 1
   alignment: 0
@@ -988,7 +988,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 5e97eb03825dee720800000000000000
     internalID: 0
     vertices: []
     indices: 
@@ -997,7 +997,42 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      Sprite de coche de carreras rojo y blanco_0: 3126366389400743686
+      Sprite de coche de carreras rojo y blanco_1: -1657043335643484889
+      Sprite de coche de carreras rojo y blanco_10: -6507130887961658631
+      Sprite de coche de carreras rojo y blanco_11: -4494043972245237009
+      Sprite de coche de carreras rojo y blanco_12: -3331271088201245613
+      Sprite de coche de carreras rojo y blanco_13: -5119891471867607276
+      Sprite de coche de carreras rojo y blanco_14: -3787758921436057935
+      Sprite de coche de carreras rojo y blanco_15: -4409754708147990933
+      Sprite de coche de carreras rojo y blanco_16: -4573884209403474917
+      Sprite de coche de carreras rojo y blanco_17: -8076155211407676050
+      Sprite de coche de carreras rojo y blanco_18: 8682645687204365542
+      Sprite de coche de carreras rojo y blanco_19: 8730410440812009983
+      Sprite de coche de carreras rojo y blanco_2: -8186964290507814447
+      Sprite de coche de carreras rojo y blanco_20: 8630361431296782288
+      Sprite de coche de carreras rojo y blanco_21: 4442308973870907720
+      Sprite de coche de carreras rojo y blanco_22: -3761993251589166337
+      Sprite de coche de carreras rojo y blanco_23: -539611008400266946
+      Sprite de coche de carreras rojo y blanco_24: -7053004583771345478
+      Sprite de coche de carreras rojo y blanco_25: -107545017235678843
+      Sprite de coche de carreras rojo y blanco_26: -257403720603585536
+      Sprite de coche de carreras rojo y blanco_27: 6727293617669377423
+      Sprite de coche de carreras rojo y blanco_28: 7090853087945643899
+      Sprite de coche de carreras rojo y blanco_29: 2358998271190834519
+      Sprite de coche de carreras rojo y blanco_3: -4679475871452647231
+      Sprite de coche de carreras rojo y blanco_30: 4899483008281352009
+      Sprite de coche de carreras rojo y blanco_31: 8393217812117300160
+      Sprite de coche de carreras rojo y blanco_32: 31225508417788140
+      Sprite de coche de carreras rojo y blanco_33: -4227955924755920075
+      Sprite de coche de carreras rojo y blanco_34: -8266510436369100535
+      Sprite de coche de carreras rojo y blanco_4: -7919637578748566144
+      Sprite de coche de carreras rojo y blanco_5: 762343432401376282
+      Sprite de coche de carreras rojo y blanco_6: 6466619469277557457
+      Sprite de coche de carreras rojo y blanco_7: -4587640824183877564
+      Sprite de coche de carreras rojo y blanco_8: 1737426048782636574
+      Sprite de coche de carreras rojo y blanco_9: -1070486533349587894
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
