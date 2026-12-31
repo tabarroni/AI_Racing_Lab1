@@ -1,0 +1,1005 @@
+fileFormatVersion: 2
+guid: afd47fe6287849b4792a73281be08de7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3126366389400743686
+    second: Sprite de coche de carreras rojo y blanco_0
+  - first:
+      213: -1657043335643484889
+    second: Sprite de coche de carreras rojo y blanco_1
+  - first:
+      213: -8186964290507814447
+    second: Sprite de coche de carreras rojo y blanco_2
+  - first:
+      213: -4679475871452647231
+    second: Sprite de coche de carreras rojo y blanco_3
+  - first:
+      213: -7919637578748566144
+    second: Sprite de coche de carreras rojo y blanco_4
+  - first:
+      213: 762343432401376282
+    second: Sprite de coche de carreras rojo y blanco_5
+  - first:
+      213: 6466619469277557457
+    second: Sprite de coche de carreras rojo y blanco_6
+  - first:
+      213: -4587640824183877564
+    second: Sprite de coche de carreras rojo y blanco_7
+  - first:
+      213: 1737426048782636574
+    second: Sprite de coche de carreras rojo y blanco_8
+  - first:
+      213: -1070486533349587894
+    second: Sprite de coche de carreras rojo y blanco_9
+  - first:
+      213: -6507130887961658631
+    second: Sprite de coche de carreras rojo y blanco_10
+  - first:
+      213: -4494043972245237009
+    second: Sprite de coche de carreras rojo y blanco_11
+  - first:
+      213: -3331271088201245613
+    second: Sprite de coche de carreras rojo y blanco_12
+  - first:
+      213: -5119891471867607276
+    second: Sprite de coche de carreras rojo y blanco_13
+  - first:
+      213: -3787758921436057935
+    second: Sprite de coche de carreras rojo y blanco_14
+  - first:
+      213: -4409754708147990933
+    second: Sprite de coche de carreras rojo y blanco_15
+  - first:
+      213: -4573884209403474917
+    second: Sprite de coche de carreras rojo y blanco_16
+  - first:
+      213: -8076155211407676050
+    second: Sprite de coche de carreras rojo y blanco_17
+  - first:
+      213: 8682645687204365542
+    second: Sprite de coche de carreras rojo y blanco_18
+  - first:
+      213: 8730410440812009983
+    second: Sprite de coche de carreras rojo y blanco_19
+  - first:
+      213: 8630361431296782288
+    second: Sprite de coche de carreras rojo y blanco_20
+  - first:
+      213: 4442308973870907720
+    second: Sprite de coche de carreras rojo y blanco_21
+  - first:
+      213: -3761993251589166337
+    second: Sprite de coche de carreras rojo y blanco_22
+  - first:
+      213: -539611008400266946
+    second: Sprite de coche de carreras rojo y blanco_23
+  - first:
+      213: -7053004583771345478
+    second: Sprite de coche de carreras rojo y blanco_24
+  - first:
+      213: -107545017235678843
+    second: Sprite de coche de carreras rojo y blanco_25
+  - first:
+      213: -257403720603585536
+    second: Sprite de coche de carreras rojo y blanco_26
+  - first:
+      213: 6727293617669377423
+    second: Sprite de coche de carreras rojo y blanco_27
+  - first:
+      213: 7090853087945643899
+    second: Sprite de coche de carreras rojo y blanco_28
+  - first:
+      213: 2358998271190834519
+    second: Sprite de coche de carreras rojo y blanco_29
+  - first:
+      213: 4899483008281352009
+    second: Sprite de coche de carreras rojo y blanco_30
+  - first:
+      213: 8393217812117300160
+    second: Sprite de coche de carreras rojo y blanco_31
+  - first:
+      213: 31225508417788140
+    second: Sprite de coche de carreras rojo y blanco_32
+  - first:
+      213: -4227955924755920075
+    second: Sprite de coche de carreras rojo y blanco_33
+  - first:
+      213: -8266510436369100535
+    second: Sprite de coche de carreras rojo y blanco_34
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Sprite de coche de carreras rojo y blanco_0
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 54
+        width: 1609
+        height: 865
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60fa3fdbaa5136b20800000000000000
+      internalID: 3126366389400743686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite de coche de carreras rojo y blanco_1
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 897
+        width: 115
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72daa899ddff009e0800000000000000
+      internalID: -1657043335643484889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite de coche de carreras rojo y blanco_2
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 867
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d9497baa5f026e80800000000000000
+      internalID: -8186964290507814447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite de coche de carreras rojo y blanco_3
+      rect:
+        serializedVersion: 2
+        x: 1039
+        y: 820
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c0bd03ec792f0fb0800000000000000
+      internalID: -4679475871452647231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite de coche de carreras rojo y blanco_4
+      rect:
+        serializedVersion: 2
+        x: 1109
+        y: 796
+        width: 52
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0856bd8059bc71290800000000000000
+      internalID: -7919637578748566144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite de coche de carreras rojo y blanco_5
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 145
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a14d22d0053649a00800000000000000
+      internalID: 762343432401376282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite de coche de carreras rojo y blanco_6
+      rect:
+        serializedVersion: 2
+        x: 1058
+        y: 144
+        width: 43
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d2f9eb452c0eb950800000000000000
+      internalID: 6466619469277557457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite de coche de carreras rojo y blanco_7
+      rect:
+        serializedVersion: 2
+        x: 1108
+        y: 145
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 440907d0afc6550c0800000000000000
+      internalID: -4587640824183877564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite de coche de carreras rojo y blanco_8
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 143
+        width: 24
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e16133d39c39c1810800000000000000
+      internalID: 1737426048782636574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite de coche de carreras rojo y blanco_9
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 115
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a44cbda6b2ed421f0800000000000000
+      internalID: -1070486533349587894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite de coche de carreras rojo y blanco_10
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 102
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fab2140fe602b5a0800000000000000
+      internalID: -6507130887961658631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite de coche de carreras rojo y blanco_11
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 83
+        width: 68
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe2565551d2f1a1c0800000000000000
+      internalID: -4494043972245237009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite de coche de carreras rojo y blanco_12
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 98
+        width: 23
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35c5c395892f4c1d0800000000000000
+      internalID: -3331271088201245613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite de coche de carreras rojo y blanco_13
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 112
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41787ca25dd72f8b0800000000000000
+      internalID: -5119891471867607276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite de coche de carreras rojo y blanco_14
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 115
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1beacf0545d2f6bc0800000000000000
+      internalID: -3787758921436057935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite de coche de carreras rojo y blanco_15
+      rect:
+        serializedVersion: 2
+        x: 1222
+        y: 112
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6e8b32f4776dc2c0800000000000000
+      internalID: -4409754708147990933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite de coche de carreras rojo y blanco_16
+      rect:
+        serializedVersion: 2
+        x: 1284
+        y: 80
+        width: 75
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1cccb68b8c4680c0800000000000000
+      internalID: -4573884209403474917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite de coche de carreras rojo y blanco_17
+      rect:
+        serializedVersion: 2
+        x: 1364
+        y: 106
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6d2021ef9bbbef80800000000000000
+      internalID: -8076155211407676050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite de coche de carreras rojo y blanco_18
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 112
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e4c468ff34fe7870800000000000000
+      internalID: 8682645687204365542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite de coche de carreras rojo y blanco_19
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 96
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff916fb4a06a82970800000000000000
+      internalID: 8730410440812009983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite de coche de carreras rojo y blanco_20
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 99
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0df2da30ff335c770800000000000000
+      internalID: 8630361431296782288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite de coche de carreras rojo y blanco_21
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 100
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8410b12b97046ad30800000000000000
+      internalID: 4442308973870907720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite de coche de carreras rojo y blanco_22
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 100
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffa6c9fc117bacbc0800000000000000
+      internalID: -3761993251589166337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite de coche de carreras rojo y blanco_23
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 96
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e39696795aae288f0800000000000000
+      internalID: -539611008400266946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite de coche de carreras rojo y blanco_24
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 108
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abd6b1113b1be1e90800000000000000
+      internalID: -7053004583771345478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite de coche de carreras rojo y blanco_25
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 96
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 589dd4a606ce18ef0800000000000000
+      internalID: -107545017235678843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite de coche de carreras rojo y blanco_26
+      rect:
+        serializedVersion: 2
+        x: 1354
+        y: 99
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0043f8d0ea48d6cf0800000000000000
+      internalID: -257403720603585536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite de coche de carreras rojo y blanco_27
+      rect:
+        serializedVersion: 2
+        x: 1379
+        y: 100
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8d8fec07e52c5d50800000000000000
+      internalID: 6727293617669377423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite de coche de carreras rojo y blanco_28
+      rect:
+        serializedVersion: 2
+        x: 1383
+        y: 96
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b775b758055c76260800000000000000
+      internalID: 7090853087945643899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite de coche de carreras rojo y blanco_29
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 82
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75d171cdd68dcb020800000000000000
+      internalID: 2358998271190834519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite de coche de carreras rojo y blanco_30
+      rect:
+        serializedVersion: 2
+        x: 1356
+        y: 94
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9471ca366d57ef340800000000000000
+      internalID: 4899483008281352009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite de coche de carreras rojo y blanco_31
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 80
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c3abb58123ba7470800000000000000
+      internalID: 8393217812117300160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite de coche de carreras rojo y blanco_32
+      rect:
+        serializedVersion: 2
+        x: 1293
+        y: 82
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce85c293f6fee6000800000000000000
+      internalID: 31225508417788140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite de coche de carreras rojo y blanco_33
+      rect:
+        serializedVersion: 2
+        x: 1302
+        y: 78
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53b4ae2bc784355c0800000000000000
+      internalID: -4227955924755920075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite de coche de carreras rojo y blanco_34
+      rect:
+        serializedVersion: 2
+        x: 1348
+        y: 80
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90119245e84774d80800000000000000
+      internalID: -8266510436369100535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable: {}
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
